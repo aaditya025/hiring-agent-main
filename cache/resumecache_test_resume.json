@@ -1,0 +1,148 @@
+{
+  "basics": {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1-234-567-8900",
+    "url": "https://johndoe.dev",
+    "summary": "Passionate full-stack developer with 5+ years of experience building scalable web applications. Strong contributor to open source projects.",
+    "location": {
+      "address": null,
+      "postalCode": null,
+      "city": null,
+      "countryCode": "US",
+      "region": null
+    },
+    "profiles": [
+      {
+        "network": "Portfolio",
+        "username": null,
+        "url": "https://johndoe.dev"
+      },
+      {
+        "network": "GitHub",
+        "username": "PavitKaur05",
+        "url": "https://github.com/PavitKaur05"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Acme Corp",
+      "position": "Lead Software Engineer",
+      "url": null,
+      "startDate": "2022-01",
+      "endDate": "Present",
+      "summary": "Designed and built a real-time analytics dashboard using Go and WebSockets, scaling to 10k concurrent users. Automated deployment pipelines using Docker and GitHub Actions, reducing release time by 40%. Mentored a team of 4 junior developers and established code review guidelines.",
+      "highlights": [
+        "Designed and built a real-time analytics dashboard using Go and WebSockets, scaling to 10k concurrent users.",
+        "Automated deployment pipelines using Docker and GitHub Actions, reducing release time by 40%.",
+        "Mentored a team of 4 junior developers and established code review guidelines."
+      ]
+    },
+    {
+      "name": "Tech Solutions",
+      "position": "Software Developer",
+      "url": null,
+      "startDate": "2020-01",
+      "endDate": "2022-12",
+      "summary": "Built microservices in Python (FastAPI) and integrated with PostgreSQL. Optimized database queries, reducing average API response times by 30%.",
+      "highlights": [
+        "Built microservices in Python (FastAPI) and integrated with PostgreSQL.",
+        "Optimized database queries, reducing average API response times by 30%."
+      ]
+    }
+  ],
+  "volunteer": null,
+  "education": [
+    {
+      "institution": "State University",
+      "url": null,
+      "area": "Computer Science",
+      "studyType": "B.S.",
+      "startDate": "2016-09",
+      "endDate": "2020-05",
+      "score": null,
+      "courses": null
+    }
+  ],
+  "awards": [
+    {
+      "title": "Employee of the Month",
+      "date": null,
+      "awarder": "Acme Corp",
+      "summary": null
+    }
+  ],
+  "certificates": null,
+  "publications": null,
+  "skills": [
+    {
+      "name": "Languages",
+      "level": null,
+      "keywords": [
+        "Python",
+        "Go",
+        "JavaScript",
+        "TypeScript",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Frameworks",
+      "level": null,
+      "keywords": [
+        "FastAPI",
+        "Django",
+        "React",
+        "Next.js",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "Tools",
+      "level": null,
+      "keywords": [
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "PostgreSQL"
+      ]
+    }
+  ],
+  "languages": null,
+  "interests": null,
+  "references": null,
+  "projects": [
+    {
+      "name": "PyMuPDF RAG",
+      "startDate": null,
+      "endDate": null,
+      "description": "A simple framework for RAG using PyMuPDF and LLMs.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "PyMuPDF",
+        "LLMs"
+      ],
+      "skills": [
+        "PyMuPDF",
+        "LLMs"
+      ]
+    },
+    {
+      "name": "Contributed to various Python open-source libraries",
+      "startDate": null,
+      "endDate": null,
+      "description": "Contributed to various Python open-source libraries.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "Python"
+      ],
+      "skills": [
+        "Python"
+      ]
+    }
+  ]
+}

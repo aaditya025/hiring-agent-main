@@ -1,0 +1,233 @@
+{
+  "basics": {
+    "name": "BHAVESH SUTHAR",
+    "email": "bhaveshs.tech@gmail.com",
+    "phone": "+91 9461438969",
+    "url": null,
+    "summary": "Cybersecurity student with hands-on experience in penetration testing, cloud security, network analysis, threat hunting, and Linux administration. Skilled in vulnerability assessment, security monitoring, and security-focused project development using Python and cloud technologies.",
+    "location": {
+      "address": null,
+      "postalCode": null,
+      "city": "Udaipur",
+      "countryCode": "IN",
+      "region": null
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "Bhavesh9480",
+        "url": "https://github.com/Bhavesh9480"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "bhavesh1s",
+        "url": "https://www.linkedin.com/in/bhavesh1s/"
+      },
+      {
+        "network": "TryHackMe",
+        "username": "bhavesh101suthar",
+        "url": "tryhackme.com/p/bhavesh101suthar"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "MNIT, Jaipur",
+      "position": "Research Experience",
+      "url": null,
+      "startDate": "2020-2023",
+      "endDate": "Present",
+      "summary": "Researched software fuzzing and Linux kernel fuzzing techniques for vulnerability discovery. Performed hands-on Linux kernel security testing using Syzkaller. Studied automated vulnerability detection methodologies and bug discovery workflows. Conducted practical security assessments using Kali NetHunter.",
+      "highlights": [
+        "Researched software fuzzing and Linux kernel fuzzing techniques",
+        "Performed hands-on Linux kernel security testing with Syzkaller",
+        "Studied automated vulnerability detection methodologies"
+      ]
+    },
+    {
+      "name": "OT Security Training (OT Security), Techno India NJR Institute of Technology",
+      "position": "Cyber Security Training",
+      "url": null,
+      "startDate": "2023",
+      "endDate": "Present",
+      "summary": "Completed training by Singapore University of Technology and Design (SUTD iTrust) in OT security, network security, and industrial cyberattack simulation using digital twin environments.",
+      "highlights": [
+        "Completed training in OT Security, Network Security, and Industrial Cyberattack Simulation"
+      ]
+    }
+  ],
+  "volunteer": null,
+  "education": [
+    {
+      "institution": "Techno India NJR Institute of Technology",
+      "url": null,
+      "area": "Cyber Security",
+      "studyType": "B.tech-CSE",
+      "startDate": "2023-07",
+      "endDate": "2027-06",
+      "score": "9.0",
+      "courses": null
+    },
+    {
+      "institution": "Guru Nanak Public School",
+      "url": null,
+      "area": "Schooling",
+      "studyType": "Schooling",
+      "startDate": "2020-07",
+      "endDate": "2023-06",
+      "score": "89%",
+      "courses": null
+    }
+  ],
+  "awards": [
+    {
+      "title": "RHCE (Red Hat Certified Engineer)",
+      "date": null,
+      "awarder": "Red Hat",
+      "summary": null
+    },
+    {
+      "title": "RHCSA (Red Hat Certified System Administrator)",
+      "date": null,
+      "awarder": "Red Hat",
+      "summary": null
+    },
+    {
+      "title": "Deloitte – Cybersecurity Job Simulation",
+      "date": null,
+      "awarder": "Deloitte",
+      "summary": null
+    }
+  ],
+  "certificates": null,
+  "publications": null,
+  "skills": [
+    {
+      "name": "Security Tools",
+      "level": null,
+      "keywords": [
+        "Wireshark",
+        "Burp Suite",
+        "Nmap",
+        "Metasploit",
+        "Splunk",
+        "Postman"
+      ]
+    },
+    {
+      "name": "Operating Systems",
+      "level": null,
+      "keywords": [
+        "Kali Linux",
+        "Ubuntu",
+        "Windows",
+        "Linux Administration"
+      ]
+    },
+    {
+      "name": "Automation",
+      "level": null,
+      "keywords": [
+        "Ansible"
+      ]
+    },
+    {
+      "name": "Programming",
+      "level": null,
+      "keywords": [
+        "Python",
+        "C++",
+        "Bash Scripting"
+      ]
+    },
+    {
+      "name": "Networking",
+      "level": null,
+      "keywords": [
+        "TCP/IP",
+        "DNS",
+        "HTTPS",
+        "SSH",
+        "UDP",
+        "OSI Model"
+      ]
+    },
+    {
+      "name": "Domains",
+      "level": null,
+      "keywords": [
+        "Network Security",
+        "Penetration Testing",
+        "Vulnerability Assessment",
+        "Threat Hunting",
+        "Linux Security",
+        "Cloud Security"
+      ]
+    }
+  ],
+  "languages": null,
+  "interests": null,
+  "references": null,
+  "projects": [
+    {
+      "name": "CloudSentinel",
+      "startDate": null,
+      "endDate": null,
+      "description": "Multi-Cloud Security Posture Management Platform for AWS, Azure, and GCP Cloud environments.",
+      "highlights": [],
+      "url": "https://github.com/Bhavesh9480/Cloud-Sentinels-",
+      "technologies": [
+        "FastAPI",
+        "SQLAlchemy",
+        "JWT authentication",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "skills": [
+        "FastAPI",
+        "SQLAlchemy",
+        "JWT authentication",
+        "AWS",
+        "Azure",
+        "GCP"
+      ]
+    },
+    {
+      "name": "Network Penetration Testing",
+      "startDate": null,
+      "endDate": null,
+      "description": "Conducted penetration testing in a controlled lab environment using Nmap and Metasploit.",
+      "highlights": [],
+      "url": "https://youtu.be/HK7Z6DzyfPc?si=_B54wLyiDyHBzGRa",
+      "technologies": [
+        "Nmap",
+        "Metasploit",
+        "Windows 7"
+      ],
+      "skills": [
+        "Nmap",
+        "Metasploit",
+        "Windows 7"
+      ]
+    },
+    {
+      "name": "Python Reverse Shell",
+      "startDate": null,
+      "endDate": null,
+      "description": "Developed a Python-based reverse shell using socket programming and TCP/IP communication.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "Python",
+        "Socket Programming",
+        "TCP/IP"
+      ],
+      "skills": [
+        "Python",
+        "Socket Programming",
+        "TCP/IP"
+      ]
+    }
+  ]
+}

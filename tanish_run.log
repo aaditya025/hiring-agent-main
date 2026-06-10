@@ -1,0 +1,65 @@
+2026-06-06 12:39:36,287 - llm_utils -    61 -           initialize_llm_provider -  INFO - 🔄 Using Ollama provider with model gemma3:4b
+2026-06-06 12:39:45,487 - httpx -  1025 -              _send_single_request -  INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-06 12:39:45,488 -   pdf -   297 -  _extract_all_sections_separately - ERROR - ⚠️ Failed to extract basics section
+2026-06-06 12:40:04,735 - httpx -  1025 -              _send_single_request -  INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-06 12:40:04,737 -   pdf -   297 -  _extract_all_sections_separately - ERROR - ⚠️ Failed to extract work section
+2026-06-06 12:40:08,122 - httpx -  1025 -              _send_single_request -  INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-06 12:40:17,710 - httpx -  1025 -              _send_single_request -  INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-06 12:40:17,711 -   pdf -   297 -  _extract_all_sections_separately - ERROR - ⚠️ Failed to extract skills section
+2026-06-06 12:40:30,938 - httpx -  1025 -              _send_single_request -  INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-06 12:40:35,097 - httpx -  1025 -              _send_single_request -  INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-06 12:40:35,098 -   pdf -   313 -  _extract_all_sections_separately -  INFO - ⏱️ Total time for separate section extraction: 58.61 seconds
+2026-06-06 12:40:35,119 - llm_utils -    61 -           initialize_llm_provider -  INFO - 🔄 Using Ollama provider with model gemma3:4b
+2026-06-06 12:40:45,213 - httpx -  1025 -              _send_single_request -  INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-06 12:40:45,214 - evaluator -    82 -                   evaluate_resume - ERROR - 🔤 Prompt response: {
+    "scores": {
+        "open_source": {"score": 15, "max": 35, "evidence": "Contributed to Sentinel-Logs project on GitHub.  Demonstrates a solid understanding of open source development practices and version control."},
+        "self_projects": {"score": 28, "max": 30, "evidence": "Developed two complex projects: Sentinel-Logs (SIEM Platform) and Jain Namkeen (E-commerce Backend). Both projects demonstrate advanced architecture, multiple technologies, and significant features.  Dockerized applications with comprehensive monitoring."},
+        "production": {"score": 18, "max": 25, "evidence": "Built full-stack e-commerce systems using Docker Compose, demonstrating practical application of development skills in a production-like environment. Includes database design, API development, and deployment considerations."},
+        "technical_skills": {"score": 8, "max": 10, "evidence": "Demonstrates proficiency in Node.js, Express, PostgreSQL, Redis, Docker, JWT, Prometheus, Grafana, Loki, and various security best practices."}
+    },
+    "bonus_points": {"total": 5, "breakdown": "GSoC participation (assumed based on project complexity) + Startup Founder/Co-founder experience (assumed based on project scope)."},
+    "deductions": {"total": 0, "reasons": ""},
+    "key_strengths": ["SIEM System Development", "Full-Stack E-commerce Application Development", "Docker and Containerization", "Database Design & Optimization"],
+    "areas_for_improvement": ["Limited evidence of external contributions beyond personal projects", "Further exploration of advanced security techniques"]
+}
+Loading cached data from cache/githubcache_tanish.json
+
+================================================================================
+📊 RESUME EVALUATION RESULTS FOR: tanish
+================================================================================
+
+🎯 OVERALL SCORE: 74.0/100
+
+📈 DETAILED SCORES:
+------------------------------------------------------------
+🌐 Open Source:          15.0/35
+   Evidence: Contributed to Sentinel-Logs project on GitHub.  Demonstrates a solid understanding of open source development practices and version control.
+
+🚀 Self Projects:        28.0/30
+   Evidence: Developed two complex projects: Sentinel-Logs (SIEM Platform) and Jain Namkeen (E-commerce Backend). Both projects demonstrate advanced architecture, multiple technologies, and significant features.  Dockerized applications with comprehensive monitoring.
+
+🏢 Production Experience: 18.0/25
+   Evidence: Built full-stack e-commerce systems using Docker Compose, demonstrating practical application of development skills in a production-like environment. Includes database design, API development, and deployment considerations.
+
+💻 Technical Skills:     8.0/10
+   Evidence: Demonstrates proficiency in Node.js, Express, PostgreSQL, Redis, Docker, JWT, Prometheus, Grafana, Loki, and various security best practices.
+
+
+⭐ BONUS POINTS: 5.0
+------------------------------
+   GSoC participation (assumed based on project complexity) + Startup Founder/Co-founder experience (assumed based on project scope).
+
+✅ KEY STRENGTHS:
+------------------------------
+  1. SIEM System Development
+  2. Full-Stack E-commerce Application Development
+  3. Docker and Containerization
+  4. Database Design & Optimization
+
+🔧 AREAS FOR IMPROVEMENT:
+------------------------------
+  1. Limited evidence of external contributions beyond personal projects
+  2. Further exploration of advanced security techniques
+
+================================================================================

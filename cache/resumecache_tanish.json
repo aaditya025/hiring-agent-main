@@ -1,0 +1,248 @@
+{
+  "basics": {
+    "name": "Tanish Jain",
+    "email": "tanishjain626@gmail.com",
+    "phone": "+918448376579",
+    "url": null,
+    "summary": "Backend-focused Software Developer with strong expertise in designing scalable, high-performance systems and RESTful APIs. Proficient in Node.js, distributed systems, caching strategies, and database optimization. Experienced in building production-grade applications with emphasis on performance, security, and clean architecture. Strong understanding of system design, asynchronous processing, and microservices-based architecture.",
+    "location": {
+      "address": null,
+      "postalCode": null,
+      "city": "Udaipur",
+      "countryCode": "IN",
+      "region": null
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "tanish-jain-5b986828a",
+        "url": "https://www.linkedin.com/in/tanish-jain-5b986828a/"
+      },
+      {
+        "network": "GitHub",
+        "username": "05tanish",
+        "url": "https://github.com/05tanish"
+      },
+      {
+        "network": "GitHub",
+        "username": "tanish993678",
+        "url": "https://github.com/tanish993678"
+      },
+      {
+        "network": "Portfolio",
+        "username": null,
+        "url": "https://tanish-portfolio-chi.vercel.app"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Sentinel-Logs (SIEM Platform)",
+      "position": "Software Developer",
+      "url": null,
+      "startDate": "Present",
+      "endDate": "Present",
+      "summary": "Built Docker-based SIEM system for centralized log ingestion from REST APIs, Syslog (UDP 514), CLI agent, and file-based inputs with validation and security checks. Developed rule-based threat detection engine for brute-force attacks, privilege escalation, authentication failures, and firewall anomalies. Implemented secure authentication using JWT, RBAC, bcrypt hashing, account lockout policies, and immutable audit logs. Built offline-first CLI agent with local buffering and automatic sync on reconnection. Optimized PostgreSQL performance using indexing (GIN, composite), query optimization, and connection pooling. Integrated Prometheus, Grafana, and Loki for centralized monitoring, metrics, and log aggregation. Deployed using Docker Compose with Nginx reverse proxy in a self-hosted environment.",
+      "highlights": [
+        "Developed rule-based threat detection engine",
+        "Implemented secure authentication",
+        "Optimized PostgreSQL performance",
+        "Integrated Prometheus, Grafana, and Loki"
+      ]
+    },
+    {
+      "name": "Jain Namkeen (E-commerce Backend)",
+      "position": "Software Developer",
+      "url": null,
+      "startDate": "Present",
+      "endDate": "Present",
+      "summary": "Built backend-focused e-commerce system with Node.js, Express, PostgreSQL, and Redis supporting auth, cart, orders, and payments via secure REST APIs. Designed normalized PostgreSQL schema with indexing and optimized queries for scalable and efficient data operations. Implemented Redis caching and session handling to reduce database load and improve API performance. Integrated Razorpay payment gateway with secure webhook verification for reliable transaction processing. Added security layer with JWT authentication, bcrypt hashing, CSRF protection, XSS sanitization, and rate limiting. Dockerized full-stack system using Docker Compose with PostgreSQL, Redis, backend, frontend, and Nginx reverse proxy. Integrated Prometheus, Grafana, and Loki for monitoring, metrics, and centralized logging.",
+      "highlights": [
+        "Built e-commerce system with Node.js, Express, PostgreSQL, and Redis",
+        "Implemented Redis caching and session handling",
+        "Integrated Razorpay payment gateway",
+        "Dockerized full-stack system"
+      ]
+    }
+  ],
+  "volunteer": null,
+  "education": [
+    {
+      "institution": "Techno India NJR Institute of Technology, Rajasthan Technical University, Kota",
+      "url": null,
+      "area": "Computer Science and Engineering",
+      "studyType": "Bachelor of Technology (B.Tech)",
+      "startDate": "2023-08-01",
+      "endDate": "2027-05-31",
+      "score": "8.3",
+      "courses": null
+    }
+  ],
+  "awards": [
+    {
+      "title": "HackerRank Software Developer",
+      "date": null,
+      "awarder": "HackerRank",
+      "summary": null
+    },
+    {
+      "title": "GeeksforGeeks Full Stack Development",
+      "date": null,
+      "awarder": "GeeksforGeeks",
+      "summary": null
+    },
+    {
+      "title": "Red Hat System Administration (RH124)",
+      "date": null,
+      "awarder": "Red Hat",
+      "summary": null
+    }
+  ],
+  "certificates": null,
+  "publications": null,
+  "skills": [
+    {
+      "name": "Programming Languages",
+      "level": null,
+      "keywords": [
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "Python",
+        "C++"
+      ]
+    },
+    {
+      "name": "Backend Frameworks & Libraries",
+      "level": null,
+      "keywords": [
+        "Node.js",
+        "Express.js",
+        "Django",
+        "REST APIs",
+        "Microservices"
+      ]
+    },
+    {
+      "name": "Databases",
+      "level": null,
+      "keywords": [
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Redis (Caching, Pub/Sub, Session Store)"
+      ]
+    },
+    {
+      "name": "System Design",
+      "level": null,
+      "keywords": [
+        "Distributed Systems",
+        "Event-Driven Architecture",
+        "Load Balancing",
+        "Horizontal Scaling"
+      ]
+    },
+    {
+      "name": "DevOps Tools & Technologies",
+      "level": null,
+      "keywords": [
+        "Linux",
+        "Docker",
+        "Nginx",
+        "Git",
+        "GitHub Actions",
+        "Jenkins (CI/CD)",
+        "Kubernetes",
+        "AWS (S3, EC2, IAM)"
+      ]
+    },
+    {
+      "name": "Observability Tools",
+      "level": null,
+      "keywords": [
+        "Prometheus",
+        "Grafana",
+        "Loki",
+        "Logging",
+        "Monitoring"
+      ]
+    },
+    {
+      "name": "Testing Frameworks & Methodologies",
+      "level": null,
+      "keywords": [
+        "Pytest",
+        "Postman",
+        "API Testing"
+      ]
+    },
+    {
+      "name": "Security Technologies",
+      "level": null,
+      "keywords": [
+        "JWT Authentication",
+        "RBAC",
+        "OAuth",
+        "bcrypt hashing",
+        "account lockout policies",
+        "immutable audit logs",
+        "CSRF protection",
+        "XSS sanitization",
+        "rate limiting"
+      ]
+    }
+  ],
+  "languages": null,
+  "interests": null,
+  "references": null,
+  "projects": [
+    {
+      "name": "Sentinel-Logs (SIEM Platform)",
+      "startDate": null,
+      "endDate": null,
+      "description": "Built Docker-based SIEM system for centralized log ingestion from REST APIs, Syslog (UDP 514), CLI agent, and file-based inputs with validation and security checks. Developed rule-based threat detection engine for brute-force attacks, privilege escalation, authentication failures, and firewall anomalies. Implemented secure authentication using JWT, RBAC, bcrypt hashing, account lockout policies, and immutable audit logs. Built offline-first CLI agent with local buffering and automatic sync on reconnection. Optimized PostgreSQL performance using indexing (GIN, composite), query optimization, and connection pooling. Integrated Prometheus, Grafana, and Loki for centralized monitoring, metrics, and log aggregation. Deployed using Docker Compose with Nginx reverse proxy in a self-hosted environment.",
+      "highlights": [],
+      "url": "https://github.com/05tanish/sentinel-logs",
+      "technologies": [
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Grafana",
+        "Loki",
+        "Docker"
+      ],
+      "skills": [
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Grafana",
+        "Loki",
+        "Docker"
+      ]
+    },
+    {
+      "name": "Jain Namkeen (E-commerce Backend)",
+      "startDate": null,
+      "endDate": null,
+      "description": "Built backend-focused e-commerce system with Node.js, Express, PostgreSQL, and Redis supporting auth, cart, orders, and payments via secure REST APIs. Designed normalized PostgreSQL schema with indexing and optimized queries for scalable and efficient data operations. Implemented Redis caching and session handling to reduce database load and improve API performance. Integrated Razorpay payment gateway with secure webhook verification for reliable transaction processing. Added security layer with JWT authentication, bcrypt hashing, CSRF protection, XSS sanitization, and rate limiting. Dockerized full-stack system using Docker Compose with PostgreSQL, Redis, backend, frontend, and Nginx reverse proxy. Integrated Prometheus, Grafana, and Loki for monitoring, metrics, and centralized logging.",
+      "highlights": [],
+      "url": "https://github.com/05tanish/JainNamkeen",
+      "technologies": [
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Nginx"
+      ],
+      "skills": [
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Nginx"
+      ]
+    }
+  ]
+}

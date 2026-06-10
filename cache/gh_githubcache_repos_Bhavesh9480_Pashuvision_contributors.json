@@ -1,0 +1,24 @@
+[
+  {
+    "login": "mayankgautam-dev",
+    "id": 236746038,
+    "node_id": "U_kgDODhx1Ng",
+    "avatar_url": "https://avatars.githubusercontent.com/u/236746038?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mayankgautam-dev",
+    "html_url": "https://github.com/mayankgautam-dev",
+    "followers_url": "https://api.github.com/users/mayankgautam-dev/followers",
+    "following_url": "https://api.github.com/users/mayankgautam-dev/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mayankgautam-dev/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mayankgautam-dev/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mayankgautam-dev/subscriptions",
+    "organizations_url": "https://api.github.com/users/mayankgautam-dev/orgs",
+    "repos_url": "https://api.github.com/users/mayankgautam-dev/repos",
+    "events_url": "https://api.github.com/users/mayankgautam-dev/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mayankgautam-dev/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false,
+    "contributions": 4
+  }
+]

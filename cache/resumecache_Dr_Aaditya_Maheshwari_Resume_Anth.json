@@ -1,0 +1,393 @@
+{
+  "basics": {
+    "name": "Aditya Maheshwari",
+    "email": "aadityamah@gmail.com",
+    "phone": "+91-9782006176",
+    "url": null,
+    "summary": "Developer education leader with 10+ years of experience in developer content strategy, technical content leadership, and community building. Proven track record of owning end-to-end content roadmaps across video, written tutorials, API courses, and LMS platforms. Led Google Developer Group for 3 years, training 1,000+ developers on Google Cloud and emerging technologies. Built and deployed Moodle LMS serving 4,000+ active learners with analytics dashboards tracking adoption, engagement, and fluency gains.",
+    "location": {
+      "address": null,
+      "postalCode": null,
+      "city": "Udaipur",
+      "countryCode": "IN",
+      "region": null
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": null,
+        "url": "linkedin.com/in/aadityamah"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Google Developer Group Lead",
+      "position": "Developer Community Chapter Lead",
+      "url": null,
+      "startDate": "2012-01-01",
+      "endDate": "2015-12-31",
+      "summary": "Led developer community chapter organizing 30+ technology sessions covering Google Cloud, Android, Web, and Machine Learning, directly impacting 1,000+ early-stage developers and students. Designed and delivered hands-on workshops, codelabs, and study jams aligned with Google DevRel content strategy, moving developers from awareness to building production applications. Coordinated with Google Developer Relations teams on content alignment, event programming, YouTube strategy, and developer community growth initiatives. Built speaker pipelines and mentored local developers to deliver technical talks, fostering a self-sustaining community ecosystem and ambassador program.",
+      "highlights": [
+        "Led a developer community of 1,000+ developers and students.",
+        "Designed and delivered hands-on workshops and training programs."
+      ]
+    },
+    {
+      "name": "Head of Innovation & Incubation | IIC President",
+      "position": "Head of Innovation & Incubation, IIC President",
+      "url": null,
+      "startDate": "2016-08-01",
+      "endDate": "Present",
+      "summary": "Own the developer education content roadmap end-to-end: prioritizing what gets built, when, and for whom across video, written tutorials, workshops, and course formats for 500+ engineering students annually. Built and deployed institutional LMS on Moodle serving 4,000+ active learners with course analytics dashboards measuring developer adoption, engagement, completion rates, and learning progression. Managed YouTube channel and video content production pipeline including workshop recordings, technical tutorials, and webinar series with active subscriber engagement and viewership growth. Designed and delivered 15+ structured training programs on AI/ML, Cloud Computing, Cybersecurity, and Agentic AI with formal tracking of completion rates, developer fluency gains, and career outcomes. Conducted ongoing content audits identifying what to update, remove, and add as capabilities evolved across cloud platforms, new AI features, API deprecations, and agentic capabilities. Mentored 20+ hackathon teams including Smart India Hackathon with systematic evaluation frameworks, 12-week implementation timelines, and cross-functional coordination across departments. Led cross-functional collaboration with engineering faculty, industry partners (IBM, Google, RedHat), and government bodies to align education content with real-world developer needs. Partnered on product and program launches ensuring every major capability shipped with developer education content, documentation, and training materials.",
+      "highlights": []
+    },
+    {
+      "name": "Co-Founder",
+      "position": "Co-Founder",
+      "url": null,
+      "startDate": "2020-06-01",
+      "endDate": "Present",
+      "summary": "Founded IT consultancy delivering cloud solutions, AI/ML development, digital transformation services, and developer tool integration for enterprise clients. Managed end-to-end project delivery including technical architecture, developer documentation, team coordination, and client-facing technical communication. Developed commercial web platforms and internal developer tools, translating complex technical requirements into developer-friendly, production-ready solutions.",
+      "highlights": [
+        "Founded an IT consultancy specializing in cloud solutions and AI/ML development.",
+        "Managed end-to-end project delivery for enterprise clients."
+      ]
+    },
+    {
+      "name": "Project Technical Manager, Composable Commerce",
+      "position": "Project Technical Manager, Composable Commerce",
+      "url": null,
+      "startDate": "2022-11-01",
+      "endDate": "2024-04-30",
+      "summary": "Managed cross-functional team of developers building modular API-first commerce solutions, coordinating engineering, product, and QA for seamless integration and scalability. Created internal developer documentation, API onboarding guides, and technical training materials for composable commerce platform adoption. Ensured every major feature and API integration shipped with comprehensive developer-facing documentation, knowledge base updates, and developer education content. Defined content performance metrics tracking developer adoption and activation of new platform capabilities.",
+      "highlights": [
+        "Managed a cross-functional team building API-first commerce solutions.",
+        "Created developer documentation and training materials for a composable commerce platform."
+      ]
+    },
+    {
+      "name": "Mentor, IBM Watson AI XPrize Team (Primex)",
+      "position": "Mentor, IBM Watson AI XPrize Team (Primex)",
+      "url": null,
+      "startDate": "2017-01-01",
+      "endDate": "2020-02-28",
+      "summary": "Developed and mentored the Primex team through IBM Watson's AI XPrize competition, coordinating TensorFlow developers on Seq2Seq chatbots, user profiling with RNN, and Watson API integrations. Translated complex AI/ML concepts into actionable developer learning paths for team members with varying technical backgrounds, demonstrating strong technical writing and editing skills.",
+      "highlights": [
+        "Mentored a team through an IBM Watson AI XPrize competition.",
+        "Translated complex AI/ML concepts into developer learning paths."
+      ]
+    },
+    {
+      "name": "Digital Transformation Advisor",
+      "position": "Digital Transformation Advisor",
+      "url": null,
+      "startDate": "2021-07-01",
+      "endDate": "2022-02-28",
+      "summary": "Led and mentored a team of recent graduates and interns to design and implement cloud-based, fault-tolerant systems using machine learning ecosystem. Created developer onboarding documentation and technical training materials for cloud infrastructure and ML pipeline adoption.",
+      "highlights": [
+        "Led a team of recent graduates and interns in designing cloud-based systems.",
+        "Created developer onboarding documentation and training materials."
+      ]
+    },
+    {
+      "name": "Project Administrator",
+      "position": "Project Administrator",
+      "url": null,
+      "startDate": "2012-10-01",
+      "endDate": "2016-04-30",
+      "summary": "Administered open-source educational software project, coordinating global contributors to develop high-quality developer tools and learning software for children. Managed release cycles, community contributions, documentation, and developer community engagement applicable to open-source ecosystem and developer relations management.",
+      "highlights": [
+        "Administered an open-source educational software project.",
+        "Coordinated global contributors to develop developer tools and learning software."
+      ]
+    }
+  ],
+  "volunteer": null,
+  "education": [
+    {
+      "institution": "Lincoln University College",
+      "url": null,
+      "area": "Health Illustration and Informatics with Machine Learning",
+      "studyType": "Doctor of Philosophy (Ph.D.)",
+      "startDate": "2019-01-01",
+      "endDate": "2025-12-31",
+      "score": null,
+      "courses": null
+    },
+    {
+      "institution": "Birla Institute of Technology and Science (BITS), Pilani",
+      "url": null,
+      "area": "Artificial Intelligence and Machine Learning",
+      "studyType": "Master of Technology (M.Tech)",
+      "startDate": "2024-01-01",
+      "endDate": "2026-11-30",
+      "score": null,
+      "courses": null
+    },
+    {
+      "institution": "HNG University, Gujarat",
+      "url": null,
+      "area": "Computer and Information Sciences",
+      "studyType": "Master of Science (M.S.)",
+      "startDate": "2007-07-01",
+      "endDate": "2012-06-30",
+      "score": null,
+      "courses": null
+    }
+  ],
+  "awards": [
+    {
+      "title": "Ph.D. Completion",
+      "date": null,
+      "awarder": "Lincoln University College",
+      "summary": null
+    },
+    {
+      "title": "M.Tech Completion",
+      "date": null,
+      "awarder": "Birla Institute of Technology and Science (BITS), Pilani",
+      "summary": null
+    }
+  ],
+  "certificates": null,
+  "publications": null,
+  "skills": [
+    {
+      "name": "Developer Education & Content",
+      "level": null,
+      "keywords": [
+        "Content Roadmap Strategy",
+        "Developer Content Pipeline Management",
+        "YouTube Content Production",
+        "Moodle LMS Administration",
+        "Curriculum Design",
+        "Technical Writing",
+        "API Documentation",
+        "Workshop Facilitation",
+        "Course Development"
+      ]
+    },
+    {
+      "name": "AI & Machine Learning",
+      "level": null,
+      "keywords": [
+        "TensorFlow",
+        "PyTorch",
+        "NLP",
+        "Computer Vision",
+        "LLM APIs (Claude, GPT)",
+        "Agentic AI",
+        "MLOps",
+        "Seq2Seq Models",
+        "RNN"
+      ]
+    },
+    {
+      "name": "Cloud & Infrastructure",
+      "level": null,
+      "keywords": [
+        "Google Cloud Platform",
+        "AWS",
+        "IBM Cloud",
+        "Docker",
+        "CI/CD Pipelines",
+        "Linux Administration"
+      ]
+    },
+    {
+      "name": "Software Development",
+      "level": null,
+      "keywords": [
+        "Python",
+        "JavaScript",
+        "Node.js",
+        "React",
+        "REST APIs",
+        "SQL",
+        "NoSQL",
+        "Blockchain",
+        "Web Development"
+      ]
+    },
+    {
+      "name": "Community & DevRel",
+      "level": null,
+      "keywords": [
+        "Google Developer Groups",
+        "Developer Community Programs",
+        "Hackathon Mentoring",
+        "Open Source Project Management",
+        "Ambassador Programs",
+        "Developer Advocacy"
+      ]
+    }
+  ],
+  "languages": null,
+  "interests": null,
+  "references": null,
+  "projects": [
+    {
+      "name": "Moodle LMS Deployment",
+      "startDate": null,
+      "endDate": null,
+      "description": "Built and deployed institutional LMS on Moodle serving 4,000+ active learners with course analytics dashboards measuring developer adoption, engagement, completion rates, and learning progression.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "Moodle",
+        "Analytics Dashboards",
+        "Learning Management Systems"
+      ],
+      "skills": [
+        "Moodle",
+        "Analytics Dashboards",
+        "Learning Management Systems"
+      ]
+    },
+    {
+      "name": "YouTube Channel and Video Content Production Pipeline",
+      "startDate": null,
+      "endDate": null,
+      "description": "Managed YouTube channel and video content production pipeline including workshop recordings, technical tutorials, and webinar series with active subscriber engagement and viewership growth.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "YouTube",
+        "Video Production",
+        "Content Management Systems"
+      ],
+      "skills": [
+        "YouTube",
+        "Video Production",
+        "Content Management Systems"
+      ]
+    },
+    {
+      "name": "AI/ML Training Programs",
+      "startDate": null,
+      "endDate": null,
+      "description": "Designed and delivered 15+ structured training programs on AI/ML, Cloud Computing, Cybersecurity, and Agentic AI with formal tracking of completion rates, developer fluency gains, and career outcomes.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "AI/ML",
+        "Curriculum Design",
+        "Training Programs"
+      ],
+      "skills": [
+        "AI/ML",
+        "Curriculum Design",
+        "Training Programs"
+      ]
+    },
+    {
+      "name": "Hackathon Team Mentoring",
+      "startDate": null,
+      "endDate": null,
+      "description": "Mentored 20+ hackathon teams including Smart India Hackathon with systematic evaluation frameworks, 12-week implementation timelines, and cross-functional coordination across departments.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "Hackathons",
+        "Team Mentoring",
+        "Project Management"
+      ],
+      "skills": [
+        "Hackathons",
+        "Team Mentoring",
+        "Project Management"
+      ]
+    },
+    {
+      "name": "Composable Commerce Platform Development",
+      "startDate": null,
+      "endDate": null,
+      "description": "Managed cross-functional team of developers building modular API-first commerce solutions, coordinating engineering, product, and QA for seamless integration and scalability.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "API-First Commerce",
+        "Modular Development",
+        "Scalability"
+      ],
+      "skills": [
+        "API-First Commerce",
+        "Modular Development",
+        "Scalability"
+      ]
+    },
+    {
+      "name": "Developer Documentation and Training Materials",
+      "startDate": null,
+      "endDate": null,
+      "description": "Created internal developer documentation, API onboarding guides, and technical training materials for composable commerce platform adoption.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "Documentation",
+        "API Onboarding",
+        "Technical Training"
+      ],
+      "skills": [
+        "Documentation",
+        "API Onboarding",
+        "Technical Training"
+      ]
+    },
+    {
+      "name": "AI XPrize Team Leadership",
+      "startDate": null,
+      "endDate": null,
+      "description": "Developed and mentored the Primex team through IBM Watson's AI XPrize competition, coordinating TensorFlow developers on Seq2Seq chatbots, user profiling with RNN, and Watson API integrations.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "TensorFlow",
+        "Seq2Seq Models",
+        "RNN"
+      ],
+      "skills": [
+        "TensorFlow",
+        "Seq2Seq Models",
+        "RNN"
+      ]
+    },
+    {
+      "name": "Cloud Infrastructure and ML Pipeline Adoption",
+      "startDate": null,
+      "endDate": null,
+      "description": "Created developer onboarding documentation and technical training materials for cloud infrastructure and ML pipeline adoption.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "Cloud Infrastructure",
+        "ML Pipelines",
+        "Developer Onboarding"
+      ],
+      "skills": [
+        "Cloud Infrastructure",
+        "ML Pipelines",
+        "Developer Onboarding"
+      ]
+    },
+    {
+      "name": "Open Source Software Project Administration",
+      "startDate": null,
+      "endDate": null,
+      "description": "Administered open-source educational software project, coordinating global contributors to develop high-quality developer tools and learning software for children.",
+      "highlights": [],
+      "url": null,
+      "technologies": [
+        "Open Source",
+        "Developer Tools",
+        "Community Engagement"
+      ],
+      "skills": [
+        "Open Source",
+        "Developer Tools",
+        "Community Engagement"
+      ]
+    }
+  ]
+}
